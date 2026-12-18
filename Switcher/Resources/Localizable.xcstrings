@@ -1,0 +1,807 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ — %lld×%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ — %2$lld×%3$lld"
+          }
+        }
+      },
+      "shouldTranslate": false
+    },
+    "%@ (Main)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（メイン）"
+          }
+        }
+      }
+    },
+    "%@ • %@ MB • Click to reveal": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ • %@ MB • クリックしてFinderで表示"
+          }
+        }
+      }
+    },
+    "⏸ Capture Paused": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "⏸ 一時停止中"
+          }
+        }
+      }
+    },
+    "● Capturing (%llds buffered, %@ MB)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "● 録画待機中（%lld秒バッファ済み・%@ MB）"
+          }
+        }
+      }
+    },
+    "⚠ Screen Recording Permission Needed": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "⚠ 画面収録の許可が必要です"
+          }
+        }
+      }
+    },
+    "30 fps": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 fps"
+          }
+        }
+      }
+    },
+    "60 fps": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "60 fps"
+          }
+        }
+      }
+    },
+    "720p (Compact)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "720p（コンパクト）"
+          }
+        }
+      }
+    },
+    "1080p (Balanced)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1080p（バランス）"
+          }
+        }
+      }
+    },
+    "1440p (Max Height)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1440p（最大縦解像度）"
+          }
+        }
+      }
+    },
+    "Allow Switcher in System Settings to buffer your display.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画面をバッファリングするには、システム設定でSwitcherを許可してください。"
+          }
+        }
+      }
+    },
+    "Always Capturing": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "常時録画中"
+          }
+        }
+      }
+    },
+    "Buffer is warming up. Try again in a couple of seconds.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バッファを準備中です。数秒後にもう一度お試しください。"
+          }
+        }
+      }
+    },
+    "Capture is not active.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャプチャが有効ではありません。"
+          }
+        }
+      }
+    },
+    "Capture Options": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャプチャ設定"
+          }
+        }
+      }
+    },
+    "Capture Paused": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一時停止中"
+          }
+        }
+      }
+    },
+    "Capture System Audio": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "システムオーディオを収録"
+          }
+        }
+      }
+    },
+    "Capture Trigger": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャプチャのトリガー"
+          }
+        }
+      }
+    },
+    "Capture unavailable": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存できませんでした"
+          }
+        }
+      }
+    },
+    "Choose...": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択..."
+          }
+        }
+      }
+    },
+    "Clip Length": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリップの長さ"
+          }
+        }
+      }
+    },
+    "Clip Length (%@)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリップの長さ（%@）"
+          }
+        }
+      }
+    },
+    "Could not prepare video writer: %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "動画ライターの準備に失敗しました: %@"
+          }
+        }
+      }
+    },
+    "Custom: %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カスタム: %@"
+          }
+        }
+      }
+    },
+    "Display": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスプレイ"
+          }
+        }
+      }
+    },
+    "Display & Quality": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスプレイと画質"
+          }
+        }
+      }
+    },
+    "Display %lld": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ディスプレイ %lld"
+          }
+        }
+      }
+    },
+    "Error: %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エラー: %@"
+          }
+        }
+      }
+    },
+    "Export Duration": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "書き出しの長さ"
+          }
+        }
+      }
+    },
+    "Failed to export clip: %@": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリップの書き出しに失敗しました: %@"
+          }
+        }
+      }
+    },
+    "Frame Rate": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "フレームレート"
+          }
+        }
+      }
+    },
+    "General": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一般"
+          }
+        }
+      }
+    },
+    "Grant Access": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アクセスを許可"
+          }
+        }
+      }
+    },
+    "Grant Screen Recording Permission...": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画面収録の権限を許可..."
+          }
+        }
+      }
+    },
+    "H.264 (Most Compatible)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "H.264（高い互換性）"
+          }
+        }
+      }
+    },
+    "HEVC / H.265 (Smaller Files)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HEVC / H.265（軽量ファイル）"
+          }
+        }
+      }
+    },
+    "Idle": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待機中"
+          }
+        }
+      }
+    },
+    "Keyboard Shortcut": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーボードショートカット"
+          }
+        }
+      }
+    },
+    "Launch at login": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ログイン時に起動"
+          }
+        }
+      }
+    },
+    "Live Buffer Status": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バッファ状況"
+          }
+        }
+      }
+    },
+    "Main Display (Automatic)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メインディスプレイ（自動）"
+          }
+        }
+      }
+    },
+    "Menu Bar Left-Click": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニューバー左クリック時の動作"
+          }
+        }
+      }
+    },
+    "Native (Full Display)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ネイティブ（画面そのまま）"
+          }
+        }
+      }
+    },
+    "No captured frames are in the buffer yet. Wait a moment and try again.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バッファにまだフレームがありません。少し待ってからもう一度お試しください。"
+          }
+        }
+      }
+    },
+    "No clips saved yet": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存されたクリップはまだありません"
+          }
+        }
+      }
+    },
+    "No display available for capture.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャプチャ可能なディスプレイが見つかりません。"
+          }
+        }
+      }
+    },
+    "Open Captures Folder": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存フォルダを開く"
+          }
+        }
+      }
+    },
+    "Open Menu": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニューを開く"
+          }
+        }
+      }
+    },
+    "Output & Behavior": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出力と動作"
+          }
+        }
+      }
+    },
+    "Pause Capture": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャプチャを一時停止"
+          }
+        }
+      }
+    },
+    "Play sound on capture": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存時にサウンドを再生"
+          }
+        }
+      }
+    },
+    "Press shortcut...": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーを入力..."
+          }
+        }
+      }
+    },
+    "Quit Switcher": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switcherを終了"
+          }
+        }
+      }
+    },
+    "Recent Clips": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近のクリップ"
+          }
+        }
+      }
+    },
+    "Recording": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "録画"
+          }
+        }
+      }
+    },
+    "Reset": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リセット"
+          }
+        }
+      }
+    },
+    "Resolution": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "解像度"
+          }
+        }
+      }
+    },
+    "Right-clicking the menu bar icon always opens the menu.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニューバーアイコンの右クリックでは常にメニューが開きます。"
+          }
+        }
+      }
+    },
+    "Save Clip Immediately (Switch Style)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すぐにクリップを保存"
+          }
+        }
+      }
+    },
+    "Save Folder": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存先フォルダ"
+          }
+        }
+      }
+    },
+    "Save Last %@ (%@)": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直前の%@を保存（%@）"
+          }
+        }
+      }
+    },
+    "Save Last %@ Now": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直前の%@を今すぐ保存"
+          }
+        }
+      }
+    },
+    "Saving Clip...": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリップを保存中..."
+          }
+        }
+      }
+    },
+    "Screen Recording Permission Needed": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画面収録の許可が必要です"
+          }
+        }
+      }
+    },
+    "Screen Recording Permission Required": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画面収録の許可が必要です"
+          }
+        }
+      }
+    },
+    "Select Folder": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "フォルダを選択"
+          }
+        }
+      }
+    },
+    "Settings...": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定..."
+          }
+        }
+      }
+    },
+    "Show HUD notification when saved": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存時にHUD通知を表示"
+          }
+        }
+      }
+    },
+    "Show Mouse Cursor": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マウスカーソルを表示"
+          }
+        }
+      }
+    },
+    "Start Capture": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャプチャを開始"
+          }
+        }
+      }
+    },
+    "Start capturing automatically on launch": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリ起動時に自動でキャプチャを開始"
+          }
+        }
+      }
+    },
+    "Starting Capture...": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャプチャを開始中..."
+          }
+        }
+      }
+    },
+    "Successfully saved": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存しました"
+          }
+        }
+      }
+    },
+    "Switcher — Click to save last %@ • Right-click for menu": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switcher — クリックで直前の%@を保存 • 右クリックでメニュー"
+          }
+        }
+      }
+    },
+    "Switcher (%@) — Click for menu": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switcher（%@）— クリックしてメニューを開く"
+          }
+        }
+      }
+    },
+    "Switcher Settings": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switcher 設定"
+          }
+        }
+      }
+    },
+    "Video Codec": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオコーデック"
+          }
+        }
+      }
+    },
+    "Video format description is unavailable.": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオフォーマット情報を取得できませんでした。"
+          }
+        }
+      }
+    },
+    "Show capture success HUD in screenshots": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存成功HUDをスクリーンショットに表示"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

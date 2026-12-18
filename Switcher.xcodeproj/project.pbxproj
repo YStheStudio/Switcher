@@ -1,0 +1,572 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05326552FCDBA1B4A37F4A32 /* ScreenCaptureManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3275FE9956ECBDD7461F9810 /* ScreenCaptureManager.swift */; };
+		0BF2D33BD871364B22BF0796 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 5FC75F174869B6AD348DB9A2 /* Localizable.xcstrings */; };
+		0E60F74363DDC56A9E404467 /* ShortcutRecorderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9403355F6811F03560004F5 /* ShortcutRecorderView.swift */; };
+		16583518FD6296AA81A206DC /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56E09BE5765D8E365C3E78B8 /* AppSettings.swift */; };
+		1EDA39E1A84B4CA094ECA1A1 /* RollingMediaBuffer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AE302087F5DCEC1CC7186AE /* RollingMediaBuffer.swift */; };
+		2C7CB980A999FE6884870002 /* VideoEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 190C2B057D330F1CAAAC274D /* VideoEncoder.swift */; };
+		30F8C75CFD1C9B0D56EFF894 /* CaptureHUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16BD4631B65E7558D4605859 /* CaptureHUDView.swift */; };
+		36E0EDE83356E6E85198273A /* CoreMedia.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D836C6757E738B3A83FAE54A /* CoreMedia.framework */; };
+		37A50DD0E7702D85EE4CC852 /* SwitcherApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B178558505101BC920F365A9 /* SwitcherApp.swift */; };
+		50947CC45273614C6E716EF7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2C6289FE2D71933421E07013 /* Assets.xcassets */; };
+		51ED78B495B125B88726ED78 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 2B4F26D9CD350F7C64C8E6E8 /* InfoPlist.xcstrings */; };
+		5D31FE58AC1B7EE82CE03993 /* RollingMediaBufferTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89C624FF9BB7476C66282100 /* RollingMediaBufferTests.swift */; };
+		665EF8EDA1948B0DFA04C975 /* ClipExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EF942EC3CCFF527605E6F95 /* ClipExporter.swift */; };
+		7C7C770AF8C7C02299E253E3 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 0D47A61A81561349DEBCD29A /* AppIcon.icon */; };
+		811D4DB06DD1F19F619A120C /* PipelineIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBF3D669ECFA952236920D27 /* PipelineIntegrationTests.swift */; };
+		89D9C3E989D32596EBA34AE0 /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 100599606F2AA52B83AC8533 /* ServiceManagement.framework */; };
+		B12093CAA8847BBBAD233C19 /* VideoToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9DCD793D32BD0A350B649109 /* VideoToolbox.framework */; };
+		CE8ED8220DB702959ACFD524 /* GlobalHotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D350CD77E37FD99014552CF /* GlobalHotKeyManager.swift */; };
+		D4399570D5E0D34E7FA5B756 /* StatusBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 198B7CDFC7BD8C898497594E /* StatusBarController.swift */; };
+		D6EE228F994BAC0BBED85B90 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C77FE26195E7641CE9B93F9 /* AVFoundation.framework */; };
+		DE9B74203340E5C7BCAA7C8E /* ScreenCaptureKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F4F969F867488625AEF670A5 /* ScreenCaptureKit.framework */; };
+		E628BDB6D31C64A32601CB5C /* CoreVideo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D65C907172D8AADC7649225D /* CoreVideo.framework */; };
+		EF019AB0156DF141E5948D6B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEBFF74384CCE2686861D3C3 /* SettingsView.swift */; };
+		F326ED947C6A359422010E4B /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D8F7506A97434BC785CF70AA /* Carbon.framework */; };
+		F9FFF13A58240A46A0C66CCE /* AppSettingsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFFC5D48E2859BDBC03EABB4 /* AppSettingsTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		19479DC07BE0A9ACA682E377 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 10CE70AFA4F8E4F86F4D2FAB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DD33B277E381FFC8A731E3B0;
+			remoteInfo = Switcher;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0D47A61A81561349DEBCD29A /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		100599606F2AA52B83AC8533 /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+		16BD4631B65E7558D4605859 /* CaptureHUDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureHUDView.swift; sourceTree = "<group>"; };
+		190C2B057D330F1CAAAC274D /* VideoEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoEncoder.swift; sourceTree = "<group>"; };
+		198B7CDFC7BD8C898497594E /* StatusBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarController.swift; sourceTree = "<group>"; };
+		1EF942EC3CCFF527605E6F95 /* ClipExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipExporter.swift; sourceTree = "<group>"; };
+		206916484573E3C8A38BA305 /* Switcher.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Switcher.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B4F26D9CD350F7C64C8E6E8 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		2C6289FE2D71933421E07013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3275FE9956ECBDD7461F9810 /* ScreenCaptureManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCaptureManager.swift; sourceTree = "<group>"; };
+		56E09BE5765D8E365C3E78B8 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		5FC75F174869B6AD348DB9A2 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		7AE302087F5DCEC1CC7186AE /* RollingMediaBuffer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RollingMediaBuffer.swift; sourceTree = "<group>"; };
+		7C77FE26195E7641CE9B93F9 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		7D350CD77E37FD99014552CF /* GlobalHotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalHotKeyManager.swift; sourceTree = "<group>"; };
+		89C624FF9BB7476C66282100 /* RollingMediaBufferTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RollingMediaBufferTests.swift; sourceTree = "<group>"; };
+		9DCD793D32BD0A350B649109 /* VideoToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = VideoToolbox.framework; path = System/Library/Frameworks/VideoToolbox.framework; sourceTree = SDKROOT; };
+		AEBFF74384CCE2686861D3C3 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B178558505101BC920F365A9 /* SwitcherApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwitcherApp.swift; sourceTree = "<group>"; };
+		D65C907172D8AADC7649225D /* CoreVideo.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreVideo.framework; path = System/Library/Frameworks/CoreVideo.framework; sourceTree = SDKROOT; };
+		D836C6757E738B3A83FAE54A /* CoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMedia.framework; path = System/Library/Frameworks/CoreMedia.framework; sourceTree = SDKROOT; };
+		D8F7506A97434BC785CF70AA /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
+		DBF3D669ECFA952236920D27 /* PipelineIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PipelineIntegrationTests.swift; sourceTree = "<group>"; };
+		E9403355F6811F03560004F5 /* ShortcutRecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutRecorderView.swift; sourceTree = "<group>"; };
+		EFFC5D48E2859BDBC03EABB4 /* AppSettingsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettingsTests.swift; sourceTree = "<group>"; };
+		F0828171223DB6F5DB25229A /* SwitcherTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwitcherTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F4F969F867488625AEF670A5 /* ScreenCaptureKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ScreenCaptureKit.framework; path = System/Library/Frameworks/ScreenCaptureKit.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4CA414BFDA00B260527F9AB0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE9B74203340E5C7BCAA7C8E /* ScreenCaptureKit.framework in Frameworks */,
+				B12093CAA8847BBBAD233C19 /* VideoToolbox.framework in Frameworks */,
+				D6EE228F994BAC0BBED85B90 /* AVFoundation.framework in Frameworks */,
+				36E0EDE83356E6E85198273A /* CoreMedia.framework in Frameworks */,
+				E628BDB6D31C64A32601CB5C /* CoreVideo.framework in Frameworks */,
+				F326ED947C6A359422010E4B /* Carbon.framework in Frameworks */,
+				89D9C3E989D32596EBA34AE0 /* ServiceManagement.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0DC24648C2996D86C31D225E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				56E09BE5765D8E365C3E78B8 /* AppSettings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1E0317CB82141FC75DC6E217 = {
+			isa = PBXGroup;
+			children = (
+				F3402806F22ED1D12096ACB7 /* Switcher */,
+				2AB0D7F93C32F2EF3200CDD1 /* SwitcherTests */,
+				C06B29EEFAA203B1EC5F9290 /* Frameworks */,
+				3DEA203DD2BA405B820722B5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2AB0D7F93C32F2EF3200CDD1 /* SwitcherTests */ = {
+			isa = PBXGroup;
+			children = (
+				EFFC5D48E2859BDBC03EABB4 /* AppSettingsTests.swift */,
+				DBF3D669ECFA952236920D27 /* PipelineIntegrationTests.swift */,
+				89C624FF9BB7476C66282100 /* RollingMediaBufferTests.swift */,
+			);
+			path = SwitcherTests;
+			sourceTree = "<group>";
+		};
+		3DEA203DD2BA405B820722B5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				206916484573E3C8A38BA305 /* Switcher.app */,
+				F0828171223DB6F5DB25229A /* SwitcherTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4702FA87EDE5A7BF9675097B /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				16BD4631B65E7558D4605859 /* CaptureHUDView.swift */,
+				AEBFF74384CCE2686861D3C3 /* SettingsView.swift */,
+				E9403355F6811F03560004F5 /* ShortcutRecorderView.swift */,
+				198B7CDFC7BD8C898497594E /* StatusBarController.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		479EA87517D3498C6DC5075B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B178558505101BC920F365A9 /* SwitcherApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		82365B07907A0CD6BC323720 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				1EF942EC3CCFF527605E6F95 /* ClipExporter.swift */,
+				7AE302087F5DCEC1CC7186AE /* RollingMediaBuffer.swift */,
+				3275FE9956ECBDD7461F9810 /* ScreenCaptureManager.swift */,
+				190C2B057D330F1CAAAC274D /* VideoEncoder.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		A8AD638B8EBA4478D3EFBB8C /* Hotkeys */ = {
+			isa = PBXGroup;
+			children = (
+				7D350CD77E37FD99014552CF /* GlobalHotKeyManager.swift */,
+			);
+			path = Hotkeys;
+			sourceTree = "<group>";
+		};
+		C06B29EEFAA203B1EC5F9290 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7C77FE26195E7641CE9B93F9 /* AVFoundation.framework */,
+				D8F7506A97434BC785CF70AA /* Carbon.framework */,
+				D836C6757E738B3A83FAE54A /* CoreMedia.framework */,
+				D65C907172D8AADC7649225D /* CoreVideo.framework */,
+				F4F969F867488625AEF670A5 /* ScreenCaptureKit.framework */,
+				100599606F2AA52B83AC8533 /* ServiceManagement.framework */,
+				9DCD793D32BD0A350B649109 /* VideoToolbox.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F3402806F22ED1D12096ACB7 /* Switcher */ = {
+			isa = PBXGroup;
+			children = (
+				479EA87517D3498C6DC5075B /* App */,
+				82365B07907A0CD6BC323720 /* Capture */,
+				A8AD638B8EBA4478D3EFBB8C /* Hotkeys */,
+				0DC24648C2996D86C31D225E /* Models */,
+				FD09702D296CA37CA0DC4102 /* Resources */,
+				4702FA87EDE5A7BF9675097B /* UI */,
+			);
+			path = Switcher;
+			sourceTree = "<group>";
+		};
+		FD09702D296CA37CA0DC4102 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0D47A61A81561349DEBCD29A /* AppIcon.icon */,
+				2C6289FE2D71933421E07013 /* Assets.xcassets */,
+				2B4F26D9CD350F7C64C8E6E8 /* InfoPlist.xcstrings */,
+				5FC75F174869B6AD348DB9A2 /* Localizable.xcstrings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1632004CE57C0F156E6FFC4 /* SwitcherTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FFF6679099F6A886A19EB359 /* Build configuration list for PBXNativeTarget "SwitcherTests" */;
+			buildPhases = (
+				8E21BF554301B1477CD09682 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				04C76E860F418425E4953B9B /* PBXTargetDependency */,
+			);
+			name = SwitcherTests;
+			packageProductDependencies = (
+			);
+			productName = SwitcherTests;
+			productReference = F0828171223DB6F5DB25229A /* SwitcherTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DD33B277E381FFC8A731E3B0 /* Switcher */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DFDBF2332AC3F72EA72EF0E8 /* Build configuration list for PBXNativeTarget "Switcher" */;
+			buildPhases = (
+				04ECEA596778266B55053481 /* Sources */,
+				295667DBDBB9A1203B79E23D /* Resources */,
+				4CA414BFDA00B260527F9AB0 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Switcher;
+			packageProductDependencies = (
+			);
+			productName = Switcher;
+			productReference = 206916484573E3C8A38BA305 /* Switcher.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		10CE70AFA4F8E4F86F4D2FAB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A1632004CE57C0F156E6FFC4 = {
+						ProvisioningStyle = Automatic;
+					};
+					DD33B277E381FFC8A731E3B0 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 2B350BEC6BB3A88B1DE7273C /* Build configuration list for PBXProject "Switcher" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				ja,
+			);
+			mainGroup = 1E0317CB82141FC75DC6E217;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3DEA203DD2BA405B820722B5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DD33B277E381FFC8A731E3B0 /* Switcher */,
+				A1632004CE57C0F156E6FFC4 /* SwitcherTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		295667DBDBB9A1203B79E23D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7C7C770AF8C7C02299E253E3 /* AppIcon.icon in Resources */,
+				50947CC45273614C6E716EF7 /* Assets.xcassets in Resources */,
+				51ED78B495B125B88726ED78 /* InfoPlist.xcstrings in Resources */,
+				0BF2D33BD871364B22BF0796 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		04ECEA596778266B55053481 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				16583518FD6296AA81A206DC /* AppSettings.swift in Sources */,
+				30F8C75CFD1C9B0D56EFF894 /* CaptureHUDView.swift in Sources */,
+				665EF8EDA1948B0DFA04C975 /* ClipExporter.swift in Sources */,
+				CE8ED8220DB702959ACFD524 /* GlobalHotKeyManager.swift in Sources */,
+				1EDA39E1A84B4CA094ECA1A1 /* RollingMediaBuffer.swift in Sources */,
+				05326552FCDBA1B4A37F4A32 /* ScreenCaptureManager.swift in Sources */,
+				EF019AB0156DF141E5948D6B /* SettingsView.swift in Sources */,
+				0E60F74363DDC56A9E404467 /* ShortcutRecorderView.swift in Sources */,
+				D4399570D5E0D34E7FA5B756 /* StatusBarController.swift in Sources */,
+				37A50DD0E7702D85EE4CC852 /* SwitcherApp.swift in Sources */,
+				2C7CB980A999FE6884870002 /* VideoEncoder.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8E21BF554301B1477CD09682 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9FFF13A58240A46A0C66CCE /* AppSettingsTests.swift in Sources */,
+				811D4DB06DD1F19F619A120C /* PipelineIntegrationTests.swift in Sources */,
+				5D31FE58AC1B7EE82CE03993 /* RollingMediaBufferTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		04C76E860F418425E4953B9B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DD33B277E381FFC8A731E3B0 /* Switcher */;
+			targetProxy = 19479DC07BE0A9ACA682E377 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2990CFE44BB584D792CE90E9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Switcher/Resources/Switcher.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 229L2VRR65;
+				INFOPLIST_FILE = Switcher/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.YStheStudio.Switcher;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		9025C15445CC83044F76173B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 229L2VRR65;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.YStheStudio.SwitcherTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Switcher.app/Contents/MacOS/Switcher";
+			};
+			name = Debug;
+		};
+		AB1C770E1EBC5F414526C8A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		C4A5E53F88E279B9453FFDFE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 229L2VRR65;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.YStheStudio.SwitcherTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Switcher.app/Contents/MacOS/Switcher";
+			};
+			name = Release;
+		};
+		E4AFC4A66650456A2153BB4A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		E8958FB4F38EBD41246F45D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Switcher/Resources/Switcher.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 229L2VRR65;
+				INFOPLIST_FILE = Switcher/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.YStheStudio.Switcher;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2B350BEC6BB3A88B1DE7273C /* Build configuration list for PBXProject "Switcher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4AFC4A66650456A2153BB4A /* Debug */,
+				AB1C770E1EBC5F414526C8A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DFDBF2332AC3F72EA72EF0E8 /* Build configuration list for PBXNativeTarget "Switcher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E8958FB4F38EBD41246F45D7 /* Debug */,
+				2990CFE44BB584D792CE90E9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FFF6679099F6A886A19EB359 /* Build configuration list for PBXNativeTarget "SwitcherTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9025C15445CC83044F76173B /* Debug */,
+				C4A5E53F88E279B9453FFDFE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 10CE70AFA4F8E4F86F4D2FAB /* Project object */;
+}
